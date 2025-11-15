@@ -1,0 +1,8 @@
+1. introduccion  		(banner izq)
+2. Sobre nosotros.		(Pag libro)
+3. Servicios		(Pag Libros)
+4. Fondos Documentales.	(Lomo Libros)
+5. Areas de trabajo		(Pag Libros, mujer leyendo,fragmento,restauracion)
+6. Reconocimientos		(Contactos)
+7.Contactos.		((Contactos))	
+
