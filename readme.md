@@ -1,0 +1,1 @@
+aplicación promocional para el archivo histórico de villa clara, muestra texto, imagenes y lee codigos QR, tiene menú lateral y usa navegación.
